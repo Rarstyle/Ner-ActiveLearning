@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+active_learning_ner_smoke_executed.ipynb
+*.pyc
+.DS_Store
